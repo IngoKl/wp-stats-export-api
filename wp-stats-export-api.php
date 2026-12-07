@@ -1,6 +1,8 @@
 <?php
 /**
  * Plugin Name:       Stats Export API
+ * Plugin URI:        https://github.com/IngoKl/wp-stats-export-api
+ * Author:            Ingo Kleiber
  * Description:       Exposes aggregate statistics from analytics plugins (WP Statistics, Statify, ...) through one read-only, API-key protected REST endpoint.
  * Version:           1.0.0
  * Requires at least: 5.6
